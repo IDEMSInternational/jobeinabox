@@ -58,7 +58,11 @@ RUN --mount=type=secret,id=api_keys \
         php-mbstring \
         php-intl \
         python3 \
+        python3-networkx \
+        python3-numpy \
+        python3-pandas \
         python3-pip \
+        python3-scipy \
         python3-setuptools \
         pylint \
         sqlite3 \
